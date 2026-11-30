@@ -1,7 +1,7 @@
 #AI Tutor for Matric Students in Pakistan
 Building AI course project
 
-## Summary
+## Summary 
 This is a Building AI course project. My idea is an AI tutor that helps Matric students in Pakistan understand Math, Science, and English in simple Urdu and English. Students ask a question and the tutor explains it step by step with examples and practice questions.
 
 ## Background
